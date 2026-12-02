@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 
-MODEL_PATH = Path(__file__).resolve().parents[1] / "solutions" / "model.pickle"
+MODEL_PATH = Path(__file__).resolve().parents[1] / "model.pickle"
 FEATURES = (
     "name", "year", "km_driven", "fuel", "seller_type", "transmission",
     "owner", "mileage", "engine", "max_power", "torque", "seats",
